@@ -1,0 +1,11 @@
+# Ignore IntelliJ / IDE files
+.idea/
+*.iml
+
+target/
+out/
+WorkSpace/
+SpringWorkSpace/
+mysql/
+
+.DS_Store
