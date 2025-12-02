@@ -8,7 +8,7 @@
           class="org.learning.repository.HibernateCustomerRepositoryImpl"></bean>
 
     <bean name="customerService" class="org.learning.service.CustomerServiceImpl">
-        <property name="customerRepository" ref="customerRepository" />
+        <constructor-arg index="0" ref="customerRepository"/>
     </bean>
 
 </beans>

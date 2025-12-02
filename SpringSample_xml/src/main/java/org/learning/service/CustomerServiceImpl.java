@@ -10,7 +10,12 @@ public class CustomerServiceImpl implements CustomerService {
     private CustomerRepository customerRepository;
 
     //Setter Injection
-    public void setCustomerRepository(CustomerRepository customerRepository) {
+    public CustomerServiceImpl(){
+
+    }
+
+    //Constructor Injection
+    public CustomerServiceImpl(CustomerRepository customerRepository){
         this.customerRepository = customerRepository;
     }
 
